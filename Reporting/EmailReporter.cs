@@ -56,7 +56,7 @@ public sealed class EmailReporter
         using var smtp = new SmtpClient();
         await smtp.ConnectAsync(host, port, SecureSocketOptions.StartTls);
         await smtp.AuthenticateAsync(user, key);
-        await smtp.SendAsync(message);
+        await smtp.SendAsync(new MailKit.SendRequest(message));
         await smtp.DisconnectAsync(quit: true);
 
         Console.WriteLine($"email sent: \"{subject}\" -> {to}");
