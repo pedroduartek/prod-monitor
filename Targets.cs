@@ -14,7 +14,14 @@ public static class Targets
         new("DUARTEK", "https://www.duartek.pt/", "casa"),
         new("Ourivesaria Rinchoa", "https://www.ourivesariarinchoa.pt/", "ourivesaria"),
         new("pedroduartek.com", "https://pedroduartek.com/", "pedro"),
+        new("Casas Iluminadas", "https://casasiluminadas.com/", "casa"),
     ];
+
+    public const string CasasUrl = "https://casasiluminadas.com";
+    public const string CasasWwwUrl = "https://www.casasiluminadas.com/";
+    // workers.dev stays on for links shared before the domain; the page sends
+    // visitors on to the domain, and the Worker keeps admin closed there.
+    public const string CasasWorkersDevUrl = "https://casas-iluminadas.pedroduartek.workers.dev";
 
     public static readonly string[] TlsHosts =
     [
@@ -22,6 +29,7 @@ public static class Targets
         "www.ourivesariarinchoa.pt",
         "pedroduartek.com",
         "api.pedroduartek.com",
+        "casasiluminadas.com",
     ];
 
     // The ai-chat-api is checked indirectly via this site's chat launcher, which
@@ -38,5 +46,6 @@ public static class Targets
         "pedroduartek.com",
         "duartek.pt",
         "ourivesariarinchoa.pt",
+        "casasiluminadas.com",
     ];
 }

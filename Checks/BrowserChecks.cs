@@ -45,6 +45,8 @@ public static class BrowserChecks
             "ai-chat-api is healthy (chat launcher on pedroduartek.com)",
             () => CheckChatLauncherAsync(context)));
 
+        results.AddRange(await CasasIluminadasChecks.RunAsync(context, (n, c) => Retry(n, c)));
+
         await context.CloseAsync();
         return results;
     }
