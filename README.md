@@ -12,7 +12,7 @@ Daily synthetic monitoring for the production apps, with email reports. A small
 - **ai-chat-api**: checked indirectly on `pedroduartek.com`, where the chat
   launcher only appears once the browser reaches the API health endpoint
   (Cloudflare's Bot Fight Mode blocks direct requests from CI/datacenter IPs).
-- **Casas Iluminadas**: the map API returns data, the `www` and old `workers.dev`
+- **Casas Iluminadas**: the map API returns data, the OpenStreetMap tiles load, the hourly job runs, the `www` and old `workers.dev`
   links reach the domain, and admin stays closed (Cloudflare Access on the domain,
   403 on `workers.dev`).
 - **TLS**: every host's certificate is valid for at least 14 more days.
