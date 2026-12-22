@@ -24,7 +24,7 @@ public static class TlsCheck
                 await using var ssl = new SslStream(
                     client.GetStream(), leaveInnerStreamOpen: false,
                     userCertificateValidationCallback: (_, _, _, _) => true);
-                await ssl.AuthenticateAsClientAsync(host);
+                await ssl.AuthenticateAsClientAsync(host).WaitAsync(TimeSpan.FromSeconds(15));
 
                 var cert = ssl.RemoteCertificate as X509Certificate2
                            ?? new X509Certificate2(ssl.RemoteCertificate!);

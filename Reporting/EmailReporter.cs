@@ -59,7 +59,7 @@ public sealed class EmailReporter
         await smtp.SendAsync(new MailKit.SendRequest(message));
         await smtp.DisconnectAsync(quit: true);
 
-        Console.WriteLine($"email sent: \"{subject}\" -> {to}");
+        Console.WriteLine($"email sent: \"{subject}\"");
     }
 
     private static string BuildHtml(
